@@ -108,3 +108,5 @@ Each run is logged to `C:\USB_Backup\copy_log.txt`.
 - Removable-drive detection uses `DriveType=2` — some external drives/enclosures may report as fixed disks (`DriveType=3`) instead and won't be detected.
 - The watcher only runs while you're logged in ("Run only when user is logged on"). If you need it to run before login too, switch to "Run whether user is logged on or not" — but note this runs the task as the SYSTEM account, so any paths depending on `%USERNAME%` will break. Stick to hardcoded paths (like the default `C:\USB_Backup`) if you do this.
 - No file-locking/retry beyond `robocopy`'s built-in `/R:2 /W:5` (2 retries, 5 second wait) — very large drives or files in active use elsewhere may need a longer retry window.
+
+made by SAV
